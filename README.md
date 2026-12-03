@@ -2,7 +2,8 @@
 
 $$\color{#804682}{\text{proud father of 15 kids}}$$
 
-$$\color{#FDEFDE}{\text{i go by frost or ussr, I'm a minor, I might look like cold, I can't be online so much in school days, but I can be online in weekends,,,}}$$
+$$\color{#FDEFDE}{\text{i go by frost or ussr, I'm a minor, I might look like cold, I can't be online so much in school days, but I can be online in weekends}}$$
+
 
 $$\color{#804682}{\text{my friends are @SouHeroiDouMar and @zephhatred}}$$
 
