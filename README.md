@@ -1,3 +1,7 @@
+<a href="https://ibb.co/gMhjk0QD"><img src="https://i.ibb.co/mCgDfndH/Ba-l-ks-z138-20261203181549.png" alt="Ba-l-ks-z138-20261203181549" border="0"></a>
+
+$$\color{#804682}{\text{proud father of 15 kids}}$$
+
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F72A2A&width=435&lines=Slysh'!+ty+zalip;opa-opa-op;Opa+ty+zalip;Opa-opa-op;Slysh'!+ty+zalip;Opa-opa-op)](https://git.io/typing-svg)
 
